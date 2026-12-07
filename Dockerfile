@@ -47,8 +47,16 @@ apt-get install --yes \
   "libc-gconv-modules-extra=2.43-2ubuntu2.7" \
   "libpcre2-8-0=10.46-1ubuntu0.1" \
   "perl-base=5.40.1-7ubuntu0.4" \
-  "libssl3t64=3.5.5-1ubuntu3.7" \
-  "openssl-provider-legacy=3.5.5-1ubuntu3.7" \
+  "libssl3t64=3.5.5-1ubuntu3.8" \
+  "openssl-provider-legacy=3.5.5-1ubuntu3.8" \
+  "bsdutils=1:2.41.3-3ubuntu2.4" \
+  "libblkid1=2.41.3-3ubuntu2.4" \
+  "libmount1=2.41.3-3ubuntu2.4" \
+  "libsmartcols1=2.41.3-3ubuntu2.4" \
+  "libuuid1=2.41.3-3ubuntu2.4" \
+  "login=1:4.16.0-2+really2.41.3-3ubuntu2.4" \
+  "mount=2.41.3-3ubuntu2.4" \
+  "util-linux=2.41.3-3ubuntu2.4" \
   "zlib1g=1:1.3.dfsg+really1.3.1-1ubuntu3.2"
 apt-get clean --yes
 EOF
