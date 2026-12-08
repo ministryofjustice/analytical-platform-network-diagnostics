@@ -46,7 +46,7 @@ apt-get install --yes \
   "libc-bin=2.43-2ubuntu2.7" \
   "libc-gconv-modules-extra=2.43-2ubuntu2.7" \
   "libpcre2-8-0=10.46-1ubuntu0.1" \
-  "perl-base=5.40.1-7ubuntu0.4" \
+  "perl-base=5.40.1-7ubuntu0.5" \
   "libssl3t64=3.5.5-1ubuntu3.8" \
   "openssl-provider-legacy=3.5.5-1ubuntu3.8" \
   "bsdutils=1:2.41.3-3ubuntu2.4" \
