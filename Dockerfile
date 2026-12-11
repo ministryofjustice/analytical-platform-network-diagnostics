@@ -34,17 +34,17 @@ RUN <<EOF
 apt-get update --yes
 
 apt-get install --yes \
-  "apt=3.2.1ubuntu0.1" \
-  "libapt-pkg7.0=3.2.1ubuntu0.1" \
+  "apt=3.2.2ubuntu0.1" \
+  "libapt-pkg7.0=3.2.2ubuntu0.1" \
   "curl=8.18.0-1ubuntu2.8" \
-  "gpgv=2.4.8-4ubuntu3.1" \
+  "gpgv=2.4.8-4ubuntu3.2" \
   "gzip=1.14-1~exp2ubuntu1.1" \
   "iputils-ping=3:20250605-1ubuntu1" \
   "netcat-openbsd=1.234-1" \
   "traceroute=1:2.1.6-1build1" \
-  "libc6=2.43-2ubuntu2.7" \
-  "libc-bin=2.43-2ubuntu2.7" \
-  "libc-gconv-modules-extra=2.43-2ubuntu2.7" \
+  "libc6=2.43-2ubuntu2.8" \
+  "libc-bin=2.43-2ubuntu2.8" \
+  "libc-gconv-modules-extra=2.43-2ubuntu2.8" \
   "libpcre2-8-0=10.46-1ubuntu0.1" \
   "perl-base=5.40.1-7ubuntu0.5" \
   "libssl3t64=3.5.5-1ubuntu3.8" \
