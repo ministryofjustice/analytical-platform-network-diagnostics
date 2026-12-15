@@ -57,7 +57,10 @@ apt-get install --yes \
   "login=1:4.16.0-2+really2.41.3-3ubuntu2.4" \
   "mount=2.41.3-3ubuntu2.4" \
   "util-linux=2.41.3-3ubuntu2.4" \
-  "zlib1g=1:1.3.dfsg+really1.3.1-1ubuntu3.2"
+  "zlib1g=1:1.3.dfsg+really1.3.1-1ubuntu3.2" \
+  "gcc-16-base=16-20260322-1ubuntu1.1" \
+  "libgcc-s1=16-20260322-1ubuntu1.1" \
+  "libstdc++6=16-20260322-1ubuntu1.1"
 apt-get clean --yes
 EOF
 
