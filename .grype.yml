@@ -33,3 +33,15 @@ ignore:
   - vulnerability: CVE-2026-97043
     package: *pebble
     reason: "Go stdlib in upstream-bundled Pebble; awaiting base image rebuild."
+  - vulnerability: GO-2026-7051
+    package: *pebble
+    reason: "Go stdlib in upstream-bundled Pebble; awaiting base image rebuild."
+  - vulnerability: GO-2026-7052
+    package: *pebble
+    reason: "Go stdlib in upstream-bundled Pebble; awaiting base image rebuild."
+  - vulnerability: GO-2026-7037
+    package: *pebble
+    reason: "Go stdlib in upstream-bundled Pebble; awaiting base image rebuild."
+  - vulnerability: GO-2026-7038
+    package: *pebble
+    reason: "Go stdlib in upstream-bundled Pebble; awaiting base image rebuild."
