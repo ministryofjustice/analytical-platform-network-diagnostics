@@ -46,7 +46,7 @@ apt-get install --yes \
   "libc-bin=2.43-2ubuntu2.8" \
   "libc-gconv-modules-extra=2.43-2ubuntu2.8" \
   "libpcre2-8-0=10.46-1ubuntu0.1" \
-  "perl-base=5.40.1-7ubuntu0.5" \
+  "perl-base=5.40.1-7ubuntu0.6" \
   "libssl3t64=3.5.5-1ubuntu3.8" \
   "openssl-provider-legacy=3.5.5-1ubuntu3.8" \
   "bsdutils=1:2.41.3-3ubuntu2.4" \
@@ -59,8 +59,7 @@ apt-get install --yes \
   "util-linux=2.41.3-3ubuntu2.4" \
   "zlib1g=1:1.3.dfsg+really1.3.1-1ubuntu3.2" \
   "gcc-16-base=16-20260322-1ubuntu1.1" \
-  "libgcc-s1=16-20260322-1ubuntu1.1" \
-  "libstdc++6=16-20260322-1ubuntu1.1"
+  "libgcc-s1=16-20260322-1ubuntu1.1"
 apt-get clean --yes
 EOF
 
