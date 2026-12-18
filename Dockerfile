@@ -42,6 +42,8 @@ apt-get install --yes \
   "iputils-ping=3:20250605-1ubuntu1" \
   "netcat-openbsd=1.234-1" \
   "traceroute=1:2.1.6-1build1" \
+  "login.defs=1:4.17.4-2ubuntu3.2" \
+  "passwd=1:4.17.4-2ubuntu3.2" \
   "libc6=2.43-2ubuntu2.8" \
   "libc-bin=2.43-2ubuntu2.8" \
   "libc-gconv-modules-extra=2.43-2ubuntu2.8" \
