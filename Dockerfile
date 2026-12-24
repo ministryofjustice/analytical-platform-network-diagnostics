@@ -44,9 +44,9 @@ apt-get install --yes \
   "traceroute=1:2.1.6-1build1" \
   "login.defs=1:4.17.4-2ubuntu3.2" \
   "passwd=1:4.17.4-2ubuntu3.2" \
-  "libc6=2.43-2ubuntu2.8" \
-  "libc-bin=2.43-2ubuntu2.8" \
-  "libc-gconv-modules-extra=2.43-2ubuntu2.8" \
+  "libc6=2.43-2ubuntu2.9" \
+  "libc-bin=2.43-2ubuntu2.9" \
+  "libc-gconv-modules-extra=2.43-2ubuntu2.9" \
   "libpcre2-8-0=10.46-1ubuntu0.1" \
   "perl-base=5.40.1-7ubuntu0.7" \
   "libssl3t64=3.5.5-1ubuntu3.8" \
